@@ -1,4 +1,8 @@
+
+
 MessageBoard
 ============
 
-ÁôÑÔ°å£¬»ùÓÚphp¡£
+???Ô°å£¬???php??
+
+Import `sql/MessageBoard.sql` into a MySQL database named `messageboard`.
